@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1793031055105,
+  "lastUpdate": 1797015958344,
   "repoUrl": "https://github.com/azaj01/repomix",
   "entries": {
     "Repomix Performance": [
@@ -263,6 +263,44 @@ window.BENCHMARK_DATA = {
             "range": "±35",
             "unit": "ms",
             "extra": "Median of 20 runs\nQ1: 1381ms, Q3: 1416ms\nAll times: 1364, 1374, 1376, 1379, 1381, 1381, 1382, 1388, 1391, 1392, 1393, 1407, 1409, 1409, 1411, 1416, 1417, 1423, 1444, 1484ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+          "message": "Merge pull request #2103 from yamadashy/dependabot/npm_and_yarn/website/client/npm_and_yarn-9f0afab319\n\nbuild(deps): Bump the npm_and_yarn group across 1 directory with 2 updates",
+          "timestamp": "2026-12-06T17:27:46+09:00",
+          "tree_id": "788e10f94a8283f0e4f3e781b10928f62da3d971",
+          "url": "https://github.com/azaj01/repomix/commit/597d8773d6e8dd21203df1da02b9f17b957a4dd9"
+        },
+        "date": 1797015958051,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Repomix Pack (Linux)",
+            "value": 481,
+            "range": "±8",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 477ms, Q3: 485ms\nAll times: 469, 474, 476, 477, 477, 477, 478, 478, 480, 480, 481, 483, 483, 483, 484, 485, 486, 486, 487, 491ms"
+          },
+          {
+            "name": "Repomix Pack (Windows)",
+            "value": 580,
+            "range": "±17",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 574ms, Q3: 591ms\nAll times: 549, 563, 565, 567, 567, 574, 574, 577, 578, 580, 580, 584, 588, 589, 590, 591, 599, 605, 609, 681ms"
           }
         ]
       }
